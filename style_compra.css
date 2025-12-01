@@ -1,0 +1,140 @@
+/* --- CSS BÁSICO PARA O LAYOUT (Baseado no seu código) --- */
+        body { margin: 0; font-family: Arial, sans-serif; background-color: #f9f9f9; overflow-x: hidden; }
+        
+        /* Estilo do Header */
+        .topo {
+            background-color: #ff4444; /* Cor do SENAI/Exemplo */
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 10;
+        }
+        .logo { height: 90px; }
+        .menu-icon { height: 50px; cursor: pointer; }
+
+     
+       
+        
+        .barra-pesquisa img { height: 15px; }
+
+        /* Estilo das Categorias */
+        .categorias { display: flex; justify-content: center; gap: 30px; padding: 20px; background: #DF3030; }
+        .cat { text-align: center; display: flex; flex-direction: column; align-items: center; cursor: pointer; }
+        .cat img { width: 50px; height: 50px; object-fit: contain; }
+
+        /* Banner e Produtos (Placeholders) */
+        .banner-grande { height: 200px; background-color: #ddd; margin: 30px; border-radius: 10px; }
+        .produtos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 10px; }
+        .item { background: white; padding: 10px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .item .img { height: 200px; background: #eee; margin-bottom: 10px; }
+        .item .desc { height: 40px; background: #ccc; }
+
+
+        /* --- AQUI COMEÇA O CSS DO MENU LATERAL (SIDEBAR) --- */
+        
+        /* O Menu Escondido */
+        .sidebar {
+            position: fixed;
+            top: 0;
+            right: -280px; /* Começa escondido na DIREITA */
+            width: 260px;
+            height: 100%;
+            background-color: #e6e6e6; /* Cor cinza do seu print */
+            box-shadow: -2px 0 5px rgba(0,0,0,0.2);
+            transition: right 0.4s ease; /* Animação suave */
+            z-index: 1000; /* Fica acima de tudo */
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Classe ativa para mostrar o menu */
+        .sidebar.ativo {
+            right: 0; /* Traz para a tela */
+        }
+
+        /* Cabeçalho do Sidebar (Botão Fechar) */
+        .sidebar-header {
+            display: flex;
+            justify-content: flex-end;
+            padding: 20px;
+        }
+        .btn-fechar {
+            font-size: 24px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            color: #333;
+        }
+
+        /* Links do Menu */
+        .sidebar ul { list-style: none; padding: 0; margin: 0; width: 100%; }
+        .sidebar ul li {
+            padding: 15px 25px;
+            display: flex;
+            align-items: center;
+            font-size: 16px;
+            color: #333;
+            cursor: pointer;
+            border-bottom: 1px solid #dcdcdc;
+        }
+        .sidebar ul li:hover { background-color: #d0d0d0; }
+        .sidebar ul li span { margin-right: 15px; font-size: 20px; }
+
+        /* Botões cinza escuro do rodapé do menu */
+        .sidebar-footer { margin-top: auto; padding-bottom: 20px; }
+        .botao-extra {
+            background-color: #a0a0a0;
+            color: #333;
+            padding: 15px;
+            margin: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Fundo escuro (Overlay) */
+        .overlay {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 900; /* Abaixo do menu, acima do site */
+            display: none; /* Invisível por padrão */
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        .overlay.ativo { display: block; opacity: 1; }
+
+        .barra-pesquisa {
+    display: flex;
+    width: 350px;
+    height: 40px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.barra-pesquisa input {
+    width: 100%;
+    border: none;
+    padding-left: 15px;
+    outline: none;
+    font-size: 16px;
+}
+
+.barra-pesquisa button {
+    width: 50px;
+    background: #000;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: 
+}
+        

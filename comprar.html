@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segunda Página</title>
+   <link rel="stylesheet" href="style_compra.css">
+</head>
+<body>
+
+    <div id="overlay" class="overlay"></div>
+
+    <aside id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <button id="btn-fechar" class="btn-fechar">✖</button>
+        </div>
+        
+        <ul>
+            <li><span>⚙️</span> Configuração</li>
+            <li><span>👤</span> Conta</li>
+            <li><span>🛒</span> Carrinho</li>
+            <li><span>📄</span> Extrato</li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="botao-extra">Quem nós somos <span>›</span></div>
+            <div class="botao-extra">Ajuda <span>›</span></div>
+        </div>
+    </aside>
+
+
+    <header class="topo">
+        <img src="img/logo-senai1.png" class="logo" alt="Logo">
+
+        <div class="barra-pesquisa">
+            <input type="text" placeholder="Pesquisa">
+            <button><img src="img/image 9.png" alt="Buscar"></button>
+        </div>
+
+        <img src="img/image 9.png" class="menu-icon" id="btn-menu" alt="Menu">
+    </header>
+
+    <nav class="categorias">
+        <div class="cat">
+            <img src="img/image 14.png" alt="">
+            <span>Comida</span>
+        </div>
+        <div class="cat">
+            <img src="img/image 15.png" alt="">
+            <span>Bebida</span>
+        </div>
+        <div class="cat">
+            <img src="img/image 16.png" alt="">
+            <span>Doce</span>
+        </div>
+    </nav>
+
+    <section class="banner-grande"></section>
+
+    <section class="produtos">
+        <div class="item"><div class="img"></div><div class="desc"></div></div>
+        <div class="item"><div class="img"></div><div class="desc"></div></div>
+        <div class="item"><div class="img"></div><div class="desc"></div></div>
+        <div class="item"><div class="img"></div><div class="desc"></div></div>
+        <div class="item"><div class="img"></div><div class="desc"></div></div>
+        <div class="item"><div class="img"></div><div class="desc"></div></div>
+    </section>
+
+    <footer class="rodape" style="padding: 20px; text-align: center; color: #666;">
+        &copy; 2024 - Seu Projeto
+    </footer>
+
+    <script>
+        const btnMenu = document.getElementById('btn-menu');
+        const btnFechar = document.getElementById('btn-fechar');
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('overlay');
+
+        // Função Abrir
+        btnMenu.addEventListener('click', () => {
+            sidebar.classList.add('ativo');
+            overlay.classList.add('ativo');
+        });
+
+        // Função Fechar (usada no botão X e no fundo escuro)
+        const fecharMenu = () => {
+            sidebar.classList.remove('ativo');
+            overlay.classList.remove('ativo');
+        };
+
+        btnFechar.addEventListener('click', fecharMenu);
+        overlay.addEventListener('click', fecharMenu);
+    </script>
+
+</body>
+</html>
